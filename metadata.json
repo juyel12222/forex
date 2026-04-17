@@ -1,0 +1,6 @@
+{
+  "name": "ForexAI: Real-time Trading Mentor",
+  "description": "A professional forex trading platform with a real-time AI mentor to guide, teach, and signal trades using voice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
